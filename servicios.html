@@ -1,28 +1,55 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" class="no-js">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Servicios — MSG Multiservicio del Golfo CME</title>
 <meta name="description" content="MSG ofrece una amplia gama de soluciones: sistemas de gas y fuego, detección y alarma, supresión de fuego, sistemas contraincendio, transporte y renta de maquinaria pesada.">
 <meta property="og:title" content="Servicios — MSG Multiservicio del Golfo CME">
 <meta property="og:description" content="MSG ofrece una amplia gama de soluciones: sistemas de gas y fuego, detección y alarma, supresión de fuego, sistemas contraincendio, transporte y renta de maquinaria pesada.">
 <meta property="og:image" content="/assets/img/hero-poster.jpg">
-<meta name="theme-color" content="#0A0F1F">
+<meta name="theme-color" content="#070B18">
 <link rel="icon" href="/assets/logos/favicon.png">
+<link rel="apple-touch-icon" href="/assets/logos/favicon.png">
+<script>
+  (function (h) {
+    h.className = 'js';
+    try { if (sessionStorage.getItem('msg-v')) h.classList.add('pl-quick'); } catch (e) {}
+  })(document.documentElement);
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Montserrat:wght@300;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/styles.css">
 </head>
 <body>
-<a href="#main" class="sr-only" style="position:absolute;left:-9999px">Saltar al contenido</a>
-<div class="topbar">
-  <div class="wrap">
-    <div class="tb-left"><span><span class="dot"></span>Llámanos: <a href="tel:9381598801">9381598801</a> / <a href="tel:9381347062">9381347062</a></span></div>
-    <div class="tb-right"><span>ISO 9001:2015</span><a href="mailto:gerenciacme@multisg.mx">gerenciacme@multisg.mx</a></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <filter id="msg-outline" x="-5%" y="-10%" width="110%" height="120%" color-interpolation-filters="sRGB">
+    <feMorphology in="SourceGraphic" operator="dilate" radius="1.6" result="d"/>
+    <feComposite in="d" in2="SourceAlpha" operator="out"/>
+  </filter>
+  <filter id="msg-outline-thin" x="-5%" y="-10%" width="110%" height="120%" color-interpolation-filters="sRGB">
+    <feMorphology in="SourceGraphic" operator="dilate" radius="1" result="d"/>
+    <feComposite in="d" in2="SourceAlpha" operator="out"/>
+  </filter>
+</svg>
+<div class="preloader is-active" id="preloader" aria-hidden="true">
+  <div class="pl-panels"><span></span><span></span><span></span><span></span><span></span></div>
+  <div class="pl-inner">
+    <div class="pl-top"><span>MSG — Multiservicio del Golfo CME</span><span>ISO 9001:2015</span></div>
+    <div class="pl-center">
+      <img class="pl-gear" src="/assets/logos/msg-icon-black.png" alt="">
+      <div class="pl-word"><span>M</span><span>S</span><span>G</span></div>
+      <div class="pl-sub">Multiservicio del Golfo CME</div>
+    </div>
+    <div class="pl-bottom">
+      <div class="pl-bar"><i></i></div>
+      <div class="pl-count"><span>000</span><small>%</small></div>
+    </div>
   </div>
 </div>
+<div class="cursor"></div><div class="cursor-ring"><span>Ver</span></div>
+<div class="progress"></div>
 <header class="header">
   <div class="wrap">
     <a class="brand" href="/" aria-label="MSG — Inicio"><img src="/assets/logos/msg-white.png" alt="MSG Multiservicio del Golfo CME" width="744" height="284"></a>
@@ -31,127 +58,171 @@
       <a href="/servicios" aria-current="page">Servicios</a>
       <a href="/contacto">Contacto</a>
     </nav>
-    <a class="btn btn-light btn-desk" href="/contacto">Solicita tu cotización ahora <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
-    <button class="menu-btn" data-menu aria-label="Abrir menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+    <div class="h-actions">
+      <span class="tagpill h-iso">ISO 9001:2015</span>
+      <a class="btn btn-light magnetic" href="/contacto">Solicita tu cotización ahora <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+      <button class="menu-btn magnetic" data-menu aria-controls="oc" aria-expanded="false">Menú <span class="burger"><i></i><i></i></span></button>
+    </div>
   </div>
 </header>
-<div class="mobile-nav" aria-hidden="true">
-  <div class="mn-top">
-    <img src="/assets/logos/msg-white.png" alt="MSG" style="height:34px;width:auto">
-    <button class="menu-btn" style="display:inline-flex" data-menu aria-label="Cerrar menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-  </div>
-  <nav>
-    <a href="/">Inicio <span>01</span></a>
-    <a href="/servicios">Servicios <span>02</span></a>
-    <a href="/contacto">Contacto <span>03</span></a>
-  </nav>
-  <a class="btn btn-primary" href="/contacto" style="margin-top:32px;justify-content:space-between">Solicita tu cotización ahora <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
-  <div class="mn-foot">
-    <a href="tel:9381598801">938 159 8801</a>
-    <a href="tel:9381347062">938 134 7062</a>
-    <a href="mailto:gerenciacme@multisg.mx">gerenciacme@multisg.mx</a>
+<div class="oc" id="oc" role="dialog" aria-modal="true" aria-label="Menú" aria-hidden="true">
+  <div class="oc-bg"><span></span><span></span><span></span><span></span></div>
+  <img class="oc-big" src="/assets/logos/msg-icon-black.png" alt="">
+  <div class="oc-scroll" data-lenis-prevent>
+    <span class="oc-grip"></span>
+    <div class="wrap">
+      <div class="oc-top">
+        <a class="brand" href="/"><img src="/assets/logos/msg-white.png" alt="MSG"></a>
+        <button class="oc-close" data-menu-close>Cerrar <span class="x"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 6l12 12M18 6L6 18"/></svg></span></button>
+      </div>
+      <div class="oc-main">
+        <nav class="oc-nav" aria-label="Menú principal">
+        <a class="oc-link" href="/" data-img="0">
+          <span class="num oc-fade">01</span>
+          <span class="mask"><span class="t"><span class="roll"><span class="roll-in"><span>Inicio</span><span><span class="ol-s">Inicio</span></span></span></span></span></span>
+          <span class="go oc-fade"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></span><span class="line"></span>
+        </a>
+        <a class="oc-link is-current" href="/servicios" data-img="1">
+          <span class="num oc-fade">02</span>
+          <span class="mask"><span class="t"><span class="roll"><span class="roll-in"><span>Servicios</span><span><span class="ol-s">Servicios</span></span></span></span></span></span>
+          <span class="go oc-fade"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></span><span class="line"></span>
+        </a>
+        <a class="oc-link" href="/contacto" data-img="2">
+          <span class="num oc-fade">03</span>
+          <span class="mask"><span class="t"><span class="roll"><span class="roll-in"><span>Contacto</span><span><span class="ol-s">Contacto</span></span></span></span></span></span>
+          <span class="go oc-fade"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></span><span class="line"></span>
+        </a>
+        <a class="oc-link" href="/assets/docs/brochure-msg.pdf" target="_blank" rel="noopener" data-img="3">
+          <span class="num oc-fade">04</span>
+          <span class="mask"><span class="t"><span class="roll"><span class="roll-in"><span>Brochure</span><span><span class="ol-s">Brochure</span></span></span></span></span></span>
+          <span class="go oc-fade"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></span><span class="line"></span>
+        </a>
+        </nav>
+        <div class="oc-aside">
+          <div class="oc-media oc-fade"><img src="/assets/img/construccion.webp" alt="" data-cap="Construcción y suministro" loading="lazy"><img src="/assets/img/gas-fuego.webp" alt="" data-cap="Sistemas de gas y fuego" class="is-on" loading="lazy"><img src="/assets/img/contraincendio.webp" alt="" data-cap="Atención personalizada" loading="lazy"><img src="/assets/img/montacargas.webp" alt="" data-cap="Descarga nuestro brochure" loading="lazy"><span class="cap">Sistemas de gas y fuego</span></div>
+          <div class="oc-quick oc-fade">
+            <a href="tel:9381598801"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> Llamar</a>
+            <a href="mailto:gerenciacme@multisg.mx"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg> Correo</a>
+          </div>
+          <div class="oc-fade"><p class="oc-h">Servicios</p><div class="oc-services"><a href="/servicios#transporte">Transporte a y de frontera mexicana</a><a href="/servicios#gas-fuego">Sistemas de gas y fuego</a><a href="/servicios#deteccion">Sistemas de detección y alarma</a><a href="/servicios#supresion">Sistemas de supresión de fuego a base de agentes</a><a href="/servicios#contraincendio">Sistemas contraincendio</a></div></div>
+        </div>
+      </div>
+      <div class="oc-foot oc-fade">
+        <span>Llámanos: <a href="tel:9381598801">9381598801</a> / <a href="tel:9381347062">9381347062</a></span>
+        <a href="mailto:gerenciacme@multisg.mx">gerenciacme@multisg.mx</a>
+        <span>ISO 9001:2015 · NMX-CC-9001-IMNC-2015</span>
+      </div>
+    </div>
   </div>
 </div>
+<nav class="dock" aria-label="Acciones rápidas">
+  <a class="dock-btn" href="tel:9381598801"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>Llamar</span></a>
+  <a class="dock-cta" href="/contacto">Cotizar ahora <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+  <button class="dock-btn" data-menu aria-controls="oc" aria-expanded="false"><span class="burger"><i></i><i></i></span><span>Menú</span></button>
+</nav>
 
 <main id="main">
 <section class="page-hero on-dark">
   <div class="bg"><img src="/assets/img/pci.webp" alt=""></div>
   <div class="wrap">
-    <div class="crumbs"><a href="/">Inicio</a> / Servicios</div>
+    <div class="crumbs ph-in"><a href="/">Inicio</a><span>/</span><span>Servicios</span></div>
+    <h1 class="page-title" aria-label="Servicios"><span class="ch">S</span><span class="ch">e</span><span class="ch">r</span><span class="ch">v</span><span class="ch">i</span><span class="ch">c</span><span class="ch">i</span><span class="ch">o</span><span class="ch">s</span></h1>
     <div class="ph-row">
-      <div>
-        <span class="eyebrow">“Tu mejor aliado comercial”</span>
-        <h1 class="display h-xl" style="margin-top:22px">Servicios</h1>
-      </div>
-      <div>
+      <span class="eyebrow ph-in">“Tu mejor aliado comercial”</span>
+      <div class="ph-in">
         <p class="lead">MSG ofrece una amplia gama de soluciones para resolver las necesidades de cualquier sector o industria del mercado, ya sea en el interior o exterior de cualquier edificio, escuela, hospital, centro de transporte o almacenamiento, sitio industrial o alguna sede corporativa.</p>
-        <a class="btn btn-light" href="#trabajos" style="margin-top:20px">Ver nuestros trabajos <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        <a class="btn btn-light magnetic" href="#trabajos" style="margin-top:20px">Ver nuestros trabajos <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
       </div>
     </div>
-    <div class="process" style="margin-top:72px"><div class="step"><span class="bar"></span><span class="mono">Fase 01</span><h3>Definición de proyecto</h3></div><div class="step"><span class="bar"></span><span class="mono">Fase 02</span><h3>Diseño de ingeniería</h3></div><div class="step"><span class="bar"></span><span class="mono">Fase 03</span><h3>ADM. de proyecto</h3></div><div class="step"><span class="bar"></span><span class="mono">Fase 04</span><h3>Ejecución y comisaría</h3></div><div class="step"><span class="bar"></span><span class="mono">Fase 05</span><h3>Mantenimiento y servicio</h3></div></div>
+    <div class="process"><div class="step"><span class="bar"></span><span class="mono">Fase 01</span><h3>Definición de proyecto</h3></div><div class="step"><span class="bar"></span><span class="mono">Fase 02</span><h3>Diseño de ingeniería</h3></div><div class="step"><span class="bar"></span><span class="mono">Fase 03</span><h3>ADM. de proyecto</h3></div><div class="step"><span class="bar"></span><span class="mono">Fase 04</span><h3>Ejecución y comisaría</h3></div><div class="step"><span class="bar"></span><span class="mono">Fase 05</span><h3>Mantenimiento y servicio</h3></div></div>
   </div>
 </section>
 
 <section class="section" id="lista">
   <div class="wrap">
     <div class="sec-head">
-      <div><span class="eyebrow reveal">Servicios</span><h2 class="display h-lg reveal d1" style="margin-top:20px">Lo que <span class="accent">hacemos</span></h2></div>
+      <div><span class="eyebrow reveal">Servicios</span><h2 class="display h-lg" data-split>Lo que <span class="ol " data-fill="1"><span class="ol-s">hacemos</span><span class="ol-f" aria-hidden="true">hacemos</span></span></h2></div>
       <span class="sec-index reveal">05 líneas de servicio</span>
     </div>
     <div class="svc-rows">
       <article class="svc-row" id="transporte">
-        <span class="n">01 / 05</span>
-        <div class="reveal">
-          <h3 class="display h-md">Transporte a y de frontera mexicana</h3>
-          <div class="q">¿En qué consiste este servicio?</div>
-          <p>En MSG ofrecemos soluciones logísticas integrales para el transporte de materiales, equipos y maquinaria pesada hacia y desde la frontera mexicana, asegurando un proceso ágil, seguro y eficiente, tanto para operaciones de importación como de exportación.</p>
-          <a class="btn btn-primary" href="/contacto">Cotizar <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        <span class="n"><span class="ol thin" data-fill="1"><span class="ol-s">01</span><span class="ol-f" aria-hidden="true">01</span></span></span>
+        <div>
+          <h3 class="display h-md" data-split>Transporte a y de frontera mexicana</h3>
+          <div class="q reveal">¿En qué consiste este servicio?</div>
+          <div class="reveal"><p>En MSG ofrecemos soluciones logísticas integrales para el transporte de materiales, equipos y maquinaria pesada hacia y desde la frontera mexicana, asegurando un proceso ágil, seguro y eficiente, tanto para operaciones de importación como de exportación.</p></div>
+          <a class="btn btn-primary magnetic reveal" href="/contacto">Cotizar <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
         </div>
-        <div class="media reveal d2"><img src="/assets/img/transporte.webp" alt="Transporte a y de frontera mexicana" loading="lazy"></div>
+        <div class="media img-reveal"><img src="/assets/img/transporte.webp" alt="Transporte a y de frontera mexicana" loading="lazy" data-parallax></div>
       </article>
       <article class="svc-row" id="gas-fuego">
-        <span class="n">02 / 05</span>
-        <div class="reveal">
-          <h3 class="display h-md">Sistemas de gas y fuego</h3>
-          <div class="q">¿En qué consiste este servicio?</div>
-          <p>Nuestros sistemas de detección de gas y fuego están diseñados para monitorear continuamente los procesos de cada instalación. Su objetivo es activar alarmas de manera oportuna ante cualquier evento anómalo, ayudando a prevenir situaciones de riesgo.</p><p>Son componentes esenciales para la seguridad, ya que protegen tanto instalaciones como activos y al personal, permitiendo anticiparse a eventos que puedan comprometer su integridad.</p>
-          <a class="btn btn-primary" href="/contacto">Cotizar <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        <span class="n"><span class="ol thin" data-fill="1"><span class="ol-s">02</span><span class="ol-f" aria-hidden="true">02</span></span></span>
+        <div>
+          <h3 class="display h-md" data-split>Sistemas de gas y fuego</h3>
+          <div class="q reveal">¿En qué consiste este servicio?</div>
+          <div class="reveal"><p>Nuestros sistemas de detección de gas y fuego están diseñados para monitorear continuamente los procesos de cada instalación. Su objetivo es activar alarmas de manera oportuna ante cualquier evento anómalo, ayudando a prevenir situaciones de riesgo.</p><p>Son componentes esenciales para la seguridad, ya que protegen tanto instalaciones como activos y al personal, permitiendo anticiparse a eventos que puedan comprometer su integridad.</p></div>
+          <a class="btn btn-primary magnetic reveal" href="/contacto">Cotizar <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
         </div>
-        <div class="media reveal d2"><img src="/assets/img/gas-fuego.webp" alt="Sistemas de gas y fuego" loading="lazy"></div>
+        <div class="media img-reveal"><img src="/assets/img/gas-fuego.webp" alt="Sistemas de gas y fuego" loading="lazy" data-parallax></div>
       </article>
       <article class="svc-row" id="deteccion">
-        <span class="n">03 / 05</span>
-        <div class="reveal">
-          <h3 class="display h-md">Sistemas de detección y alarma</h3>
-          <div class="q">¿En qué consiste este servicio?</div>
-          <p>Detectan humo o fuego en sus fases más tempranas, permitiendo una reacción rápida. Estos sistemas están pensados para facilitar la evacuación, activar protocolos de emergencia o iniciar la extinción del fuego, minimizando así posibles daños mayores.</p>
-          <a class="btn btn-primary" href="/contacto">Cotizar <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        <span class="n"><span class="ol thin" data-fill="1"><span class="ol-s">03</span><span class="ol-f" aria-hidden="true">03</span></span></span>
+        <div>
+          <h3 class="display h-md" data-split>Sistemas de detección y alarma</h3>
+          <div class="q reveal">¿En qué consiste este servicio?</div>
+          <div class="reveal"><p>Detectan humo o fuego en sus fases más tempranas, permitiendo una reacción rápida. Estos sistemas están pensados para facilitar la evacuación, activar protocolos de emergencia o iniciar la extinción del fuego, minimizando así posibles daños mayores.</p></div>
+          <a class="btn btn-primary magnetic reveal" href="/contacto">Cotizar <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
         </div>
-        <div class="media reveal d2"><img src="/assets/img/deteccion.webp" alt="Sistemas de detección y alarma" loading="lazy"></div>
+        <div class="media img-reveal"><img src="/assets/img/deteccion.webp" alt="Sistemas de detección y alarma" loading="lazy" data-parallax></div>
       </article>
       <article class="svc-row" id="supresion">
-        <span class="n">04 / 05</span>
-        <div class="reveal">
-          <h3 class="display h-md">Sistemas de supresión de fuego a base de agentes</h3>
-          <div class="q">¿En qué consiste este servicio?</div>
-          <p>Los sistemas de supresión de fuego a base de agentes ofrecen soluciones específicas para cada tipo de riesgo, utilizando tecnologías como agente limpio para áreas sensibles con equipos electrónicos, CO₂ para espacios no habitados mediante desplazamiento de oxígeno, y espuma para el control de incendios en zonas de almacenamiento de productos químicos, garantizando una respuesta eficaz y segura ante emergencias.</p>
-          <a class="btn btn-primary" href="/contacto">Cotizar <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        <span class="n"><span class="ol thin" data-fill="1"><span class="ol-s">04</span><span class="ol-f" aria-hidden="true">04</span></span></span>
+        <div>
+          <h3 class="display h-md" data-split>Sistemas de supresión de fuego a base de agentes</h3>
+          <div class="q reveal">¿En qué consiste este servicio?</div>
+          <div class="reveal"><p>Los sistemas de supresión de fuego a base de agentes ofrecen soluciones específicas para cada tipo de riesgo, utilizando tecnologías como agente limpio para áreas sensibles con equipos electrónicos, CO₂ para espacios no habitados mediante desplazamiento de oxígeno, y espuma para el control de incendios en zonas de almacenamiento de productos químicos, garantizando una respuesta eficaz y segura ante emergencias.</p></div>
+          <a class="btn btn-primary magnetic reveal" href="/contacto">Cotizar <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
         </div>
-        <div class="media reveal d2"><img src="/assets/img/supresion.webp" alt="Sistemas de supresión de fuego a base de agentes" loading="lazy"></div>
+        <div class="media img-reveal"><img src="/assets/img/supresion.webp" alt="Sistemas de supresión de fuego a base de agentes" loading="lazy" data-parallax></div>
       </article>
       <article class="svc-row" id="contraincendio">
-        <span class="n">05 / 05</span>
-        <div class="reveal">
-          <h3 class="display h-md">Sistemas contraincendio</h3>
-          <div class="q">¿En qué consiste este servicio?</div>
-          <p>Conjunto de equipos, dispositivos y bombas diseñados para detectar, contener y extinguir incendios. Protegen vidas y propiedades en instalaciones públicas o privadas, como fábricas, hospitales, centros comerciales o residencias. Son sistemas integrales que actúan con rapidez y eficacia para minimizar el impacto del fuego.</p>
-          <a class="btn btn-primary" href="/contacto">Cotizar <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        <span class="n"><span class="ol thin" data-fill="1"><span class="ol-s">05</span><span class="ol-f" aria-hidden="true">05</span></span></span>
+        <div>
+          <h3 class="display h-md" data-split>Sistemas contraincendio</h3>
+          <div class="q reveal">¿En qué consiste este servicio?</div>
+          <div class="reveal"><p>Conjunto de equipos, dispositivos y bombas diseñados para detectar, contener y extinguir incendios. Protegen vidas y propiedades en instalaciones públicas o privadas, como fábricas, hospitales, centros comerciales o residencias. Son sistemas integrales que actúan con rapidez y eficacia para minimizar el impacto del fuego.</p></div>
+          <a class="btn btn-primary magnetic reveal" href="/contacto">Cotizar <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
         </div>
-        <div class="media reveal d2"><img src="/assets/img/contraincendio.webp" alt="Sistemas contraincendio" loading="lazy"></div>
+        <div class="media img-reveal"><img src="/assets/img/contraincendio.webp" alt="Sistemas contraincendio" loading="lazy" data-parallax></div>
       </article>
     </div>
   </div>
 </section>
 
+<section class="band" aria-hidden="true">
+  <div class="band-line l1"><span>Sistemas contraincendio</span><img class="sep" src="/assets/logos/msg-icon-black.png" alt=""><span class="ol fill-white"><span class="ol-s">Gas y fuego</span><span class="ol-f" aria-hidden="true">Gas y fuego</span></span><img class="sep" src="/assets/logos/msg-icon-black.png" alt=""><span>Detección y alarma</span><img class="sep" src="/assets/logos/msg-icon-black.png" alt=""><span class="ol fill-white"><span class="ol-s">Supresión</span><span class="ol-f" aria-hidden="true">Supresión</span></span><img class="sep" src="/assets/logos/msg-icon-black.png" alt=""><span>Sistemas contraincendio</span><img class="sep" src="/assets/logos/msg-icon-black.png" alt=""><span class="ol fill-white"><span class="ol-s">Gas y fuego</span><span class="ol-f" aria-hidden="true">Gas y fuego</span></span><img class="sep" src="/assets/logos/msg-icon-black.png" alt=""><span>Detección y alarma</span><img class="sep" src="/assets/logos/msg-icon-black.png" alt=""><span class="ol fill-white"><span class="ol-s">Supresión</span><span class="ol-f" aria-hidden="true">Supresión</span></span><img class="sep" src="/assets/logos/msg-icon-black.png" alt=""></div>
+  <div class="band-line l2"><span class="ol fill-white"><span class="ol-s">Transporte</span><span class="ol-f" aria-hidden="true">Transporte</span></span><img class="sep" src="/assets/logos/msg-icon-black.png" alt=""><span>Mantenimiento</span><img class="sep" src="/assets/logos/msg-icon-black.png" alt=""><span class="ol fill-white"><span class="ol-s">Construcción</span><span class="ol-f" aria-hidden="true">Construcción</span></span><img class="sep" src="/assets/logos/msg-icon-black.png" alt=""><span>Consultoría</span><img class="sep" src="/assets/logos/msg-icon-black.png" alt=""><span class="ol fill-white"><span class="ol-s">Transporte</span><span class="ol-f" aria-hidden="true">Transporte</span></span><img class="sep" src="/assets/logos/msg-icon-black.png" alt=""><span>Mantenimiento</span><img class="sep" src="/assets/logos/msg-icon-black.png" alt=""><span class="ol fill-white"><span class="ol-s">Construcción</span><span class="ol-f" aria-hidden="true">Construcción</span></span><img class="sep" src="/assets/logos/msg-icon-black.png" alt=""><span>Consultoría</span><img class="sep" src="/assets/logos/msg-icon-black.png" alt=""></div>
+</section>
+
 <section class="section bg-steel" id="renta">
   <div class="wrap">
     <div class="sec-head">
-      <div><span class="eyebrow reveal">Renta de maquinaria</span><h2 class="display h-lg reveal d1" style="margin-top:20px">Renta de maquinaria pesada <span class="accent">para construcción</span></h2></div>
-      <a class="btn btn-primary reveal" href="/contacto">Obtén tu cotización <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+      <div><span class="eyebrow reveal">Renta de maquinaria</span><h2 class="display h-lg" data-split>Renta de maquinaria pesada <span class="accent">para construcción</span></h2></div>
+      <a class="btn btn-primary reveal magnetic" href="/contacto">Obtén tu cotización <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
     </div>
-    <div class="rent"><a class="rent-card reveal d0" href="/contacto"><div class="img"><img src="/assets/img/montacargas.webp" alt="Montacargas" loading="lazy"></div><div class="body"><div><span class="mono">R-01</span><h3>Montacargas</h3></div><svg style="width:20px;height:20px;color:var(--blue)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></div></a><a class="rent-card reveal d1" href="/contacto"><div class="img"><img src="/assets/img/almacenamiento.webp" alt="Almacenamiento" loading="lazy"></div><div class="body"><div><span class="mono">R-02</span><h3>Almacenamiento</h3></div><svg style="width:20px;height:20px;color:var(--blue)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></div></a><a class="rent-card reveal d2" href="/contacto"><div class="img"><img src="/assets/img/grua-60.webp" alt="Grúas 60 tons" loading="lazy"></div><div class="body"><div><span class="mono">R-03</span><h3>Grúas 60 tons</h3></div><svg style="width:20px;height:20px;color:var(--blue)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></div></a><a class="rent-card reveal d3" href="/contacto"><div class="img"><img src="/assets/img/hiab.webp" alt="Hiabs hasta 200 tons" loading="lazy"></div><div class="body"><div><span class="mono">R-04</span><h3>Hiabs hasta 200 tons</h3></div><svg style="width:20px;height:20px;color:var(--blue)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></div></a></div>
+    <div class="rent"><a class="rent-card reveal tilt" href="/contacto" data-cursor="Cotizar"><div class="img"><img src="/assets/img/montacargas.webp" alt="Montacargas" loading="lazy"></div><div class="body"><div><span class="mono">R-01</span><h3>Montacargas</h3></div><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></span></div></a><a class="rent-card reveal tilt" href="/contacto" data-cursor="Cotizar"><div class="img"><img src="/assets/img/almacenamiento.webp" alt="Almacenamiento" loading="lazy"></div><div class="body"><div><span class="mono">R-02</span><h3>Almacenamiento</h3></div><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></span></div></a><a class="rent-card reveal tilt" href="/contacto" data-cursor="Cotizar"><div class="img"><img src="/assets/img/grua-60.webp" alt="Grúas 60 tons" loading="lazy"></div><div class="body"><div><span class="mono">R-03</span><h3>Grúas 60 tons</h3></div><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></span></div></a><a class="rent-card reveal tilt" href="/contacto" data-cursor="Cotizar"><div class="img"><img src="/assets/img/hiab.webp" alt="Hiabs hasta 200 tons" loading="lazy"></div><div class="body"><div><span class="mono">R-04</span><h3>Hiabs hasta 200 tons</h3></div><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></span></div></a></div>
   </div>
 </section>
 
 <section class="section bg-ink on-dark" id="trabajos">
   <div class="wrap">
     <div class="sec-head">
-      <div><span class="eyebrow reveal">Portafolio</span><h2 class="display h-lg reveal d1" style="margin-top:20px">Trabajos <span class="outline">realizados</span></h2></div>
+      <div><span class="eyebrow reveal">Portafolio</span><h2 class="display h-lg" data-split>Trabajos <span class="ol " data-fill="1"><span class="ol-s">realizados</span><span class="ol-f" aria-hidden="true">realizados</span></span></h2></div>
       <span class="sec-index reveal">2024 — 2025</span>
     </div>
     <div class="tabs reveal"><button class="tab active" data-filter="all">Todos</button><button class="tab" data-filter="adiestramiento">Adiestramiento</button><button class="tab" data-filter="suministro">Suministro para equipos</button><button class="tab" data-filter="ingenieria">Ingeniería de sistemas</button><button class="tab" data-filter="instalacion">Instalación de sistemas</button><button class="tab" data-filter="graficos">Generación de gráficos</button></div>
-    <div class="projects">
-      <article class="project reveal" data-cat="adiestramiento">
+    <div class="projects" data-swipe>
+      <article class="project" data-cat="adiestramiento">
         <div class="img"><img src="/assets/img/p-adiestramiento.webp" alt="Adiestramiento" loading="lazy"></div>
         <div class="body">
           <span class="cat">01 — Adiestramiento</span>
@@ -159,7 +230,7 @@
           <dl><dt>Descripción</dt><dd>Curso de Capacitación</dd><dt>Cliente</dt><dd>Servi Sistemas de Energía S.A. de C.V.</dd><dt>Año</dt><dd>2024</dd></dl>
         </div>
       </article>
-      <article class="project reveal" data-cat="suministro">
+      <article class="project" data-cat="suministro">
         <div class="img"><img src="/assets/img/p-suministro.webp" alt="Suministro para equipos" loading="lazy"></div>
         <div class="body">
           <span class="cat">02 — Suministro para equipos</span>
@@ -167,7 +238,7 @@
           <dl><dt>Descripción</dt><dd>Suministro de equipos para Instalaciones Marinas AA</dd><dt>Cliente</dt><dd>Construcción y Mantenimiento Integrales S.A. de C.V.</dd><dt>Año</dt><dd>2024</dd></dl>
         </div>
       </article>
-      <article class="project reveal" data-cat="ingenieria">
+      <article class="project" data-cat="ingenieria">
         <div class="img"><img src="/assets/img/p-ingenieria.webp" alt="Ingeniería de detalle en sistema de detección y alarma de motogenerador" loading="lazy"></div>
         <div class="body">
           <span class="cat">03 — Ingeniería de sistemas</span>
@@ -175,7 +246,7 @@
           <dl><dt>Descripción</dt><dd>Ingeniería de Detalle en Sistema</dd><dt>Cliente</dt><dd>PEMEX</dd><dt>Año</dt><dd>2024</dd></dl>
         </div>
       </article>
-      <article class="project reveal" data-cat="instalacion">
+      <article class="project" data-cat="instalacion">
         <div class="img"><img src="/assets/img/p-instalacion.webp" alt="Instalación en sistema de detección y alarma de motogenerador" loading="lazy"></div>
         <div class="body">
           <span class="cat">04 — Instalación de sistemas</span>
@@ -183,7 +254,7 @@
           <dl><dt>Descripción</dt><dd>Detección de Alarmas</dd><dt>Cliente</dt><dd>PEMEX</dd><dt>Año</dt><dd>2024</dd></dl>
         </div>
       </article>
-      <article class="project reveal" data-cat="graficos">
+      <article class="project" data-cat="graficos">
         <div class="img"><img src="/assets/img/p-graficos-1.webp" alt="Generación de gráficos dinámicos" loading="lazy"></div>
         <div class="body">
           <span class="cat">05 — Generación de gráficos</span>
@@ -191,7 +262,7 @@
           <dl><dt>Descripción</dt><dd>Suministro, Instalación y Puesta en marcha para el sistema de gas y fuego</dd><dt>Cliente</dt><dd>OMEGAS SERVICES</dd><dt>Año</dt><dd>2025</dd></dl>
         </div>
       </article>
-      <article class="project reveal" data-cat="graficos">
+      <article class="project" data-cat="graficos">
         <div class="img"><img src="/assets/img/p-graficos-2.webp" alt="Generación de gráficos dinámicos" loading="lazy"></div>
         <div class="body">
           <span class="cat">06 — Generación de gráficos</span>
@@ -200,16 +271,18 @@
         </div>
       </article>
     </div>
+    <div class="swipe-hint"><span>Desliza</span><i><b></b></i><span class="sw-count">1 / 6</span></div>
   </div>
 </section>
 
 <section class="cta-band on-dark">
-  <img class="gear" src="/assets/logos/msg-icon-black.png" alt="" style="filter:invert(1)">
+  <img class="gear" src="/assets/logos/msg-icon-black.png" alt="">
   <div class="wrap">
-    <h2 class="display h-md reveal">Contáctenos para brindarle una atención personalizada</h2>
-    <a class="btn btn-light reveal d1" href="/contacto">Cotizar <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+    <h2 class="display h-lg" data-split>Contáctenos para brindarle una atención personalizada</h2>
+    <a class="cta-circle magnetic" href="/contacto">Cotizar<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
   </div>
 </section>
+
 </main>
 <footer class="footer on-dark">
   <div class="wrap">
@@ -235,8 +308,9 @@
           <li><a href="mailto:gerenciacme@multisg.mx">gerenciacme@multisg.mx</a></li>
         </ul>
       </div>
+      <button class="to-top magnetic" data-top aria-label="Volver arriba"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
     </div>
-    <p class="big" aria-hidden="true">MSG</p>
+    <p class="big" aria-hidden="true"><span class="ol " data-fill="end"><span class="ol-s">MSG</span><span class="ol-f" aria-hidden="true">MSG</span></span></p>
   </div>
   <div class="footer-bottom">
     <div class="wrap">
@@ -245,6 +319,17 @@
     </div>
   </div>
 </footer>
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/lenis.min.js" defer></script>
 <script src="/assets/js/main.js" defer></script>
+<script>
+  setTimeout(function () {
+    if (!window.__msgReady) {
+      var p = document.getElementById('preloader'); if (p) p.remove();
+      document.documentElement.className = 'no-js';
+    }
+  }, 6000);
+</script>
 </body>
 </html>
