@@ -256,12 +256,15 @@
     }
     const words = $$('.rot-box span');
     if (words.length > 1 && !reduce) {
-      let i = 0;
-      setInterval(() => {
-        const cur = words[i]; i = (i + 1) % words.length; const nxt = words[i];
-        G.to(cur, { yPercent: -110, duration: 0.8, ease: 'expo.inOut' });
-        G.fromTo(nxt, { yPercent: 110 }, { yPercent: 0, duration: 0.8, ease: 'expo.inOut' });
-      }, 2400);
+      // línea de tiempo en bucle: se pausa con el navegador y nunca encima palabras
+      G.set(words, { yPercent: 110, y: 0, visibility: 'visible' });
+      G.set(words[0], { yPercent: 0 });
+      const rot = G.timeline({ repeat: -1, defaults: { duration: 0.8, ease: 'expo.inOut' } });
+      words.forEach((w, i) => {
+        const nxt = words[(i + 1) % words.length];
+        rot.to(w, { yPercent: -110 }, `+=1.6`)
+          .fromTo(nxt, { yPercent: 110 }, { yPercent: 0, immediateRender: false }, '<');
+      });
     }
   }
 
