@@ -712,3 +712,25 @@ button { font: inherit; cursor: pointer; color: inherit; -webkit-tap-highlight-c
 @media (max-width: 860px) { .hide-m { display: none !important; } .hero-title .li { flex-wrap: wrap; } }
 .page-title.sm { font-size: clamp(48px, 10.4vw, 170px); }
 @media (max-width: 600px) { .page-title { font-size: 14.6vw; } .page-title.sm { font-size: 11.8vw; } }
+
+/* =========================================================
+   TÍTULOS GRANDES: nunca más anchos que su contenedor
+   ========================================================= */
+.hero-inner, .page-hero .wrap { container-type: inline-size; }
+.hero-title { font-size: min(clamp(50px, 9.2vw, 164px), 100cqi / 9.4); }
+.page-title { font-size: min(clamp(56px, 13.4vw, 220px), 100cqi / 5.6); }
+.page-title.sm { font-size: min(clamp(48px, 10.4vw, 170px), 100cqi / 8.1); }
+@media (max-width: 860px) {
+  .hero-title { font-size: min(10.6vw, 100cqi / 8.5); }
+  .page-title { font-size: min(15vw, 100cqi / 5.6); }
+}
+@media (max-width: 600px) {
+  .page-title { font-size: min(14.6vw, 100cqi / 5.6); }
+  .page-title.sm { font-size: min(11.8vw, 100cqi / 8.1); }
+}
+/* espacio para acentos (Á, Ó, Ñ) y descendentes en las máscaras de animación */
+.w { padding-top: .16em; margin-top: -.16em; padding-bottom: .1em; margin-bottom: -.1em; }
+.page-title { padding-top: .2em; margin-top: -.18em; }
+.rent-card .body > div { min-width: 0; }
+.rent-card h3 { overflow-wrap: anywhere; hyphens: auto; }
+@media (max-width: 600px) { .rent-card h3 { font-size: clamp(12px, 3.4vw, 15px); } }
