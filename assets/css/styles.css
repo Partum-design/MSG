@@ -225,9 +225,9 @@ button { font: inherit; cursor: pointer; color: inherit; -webkit-tap-highlight-c
 .oc-nav { display: flex; flex-direction: column; justify-content: center; border-top: 1px solid var(--line-inv); }
 .oc-link { display: grid; grid-template-columns: 64px 1fr auto; align-items: center; gap: 12px; padding: 14px 0; border-bottom: 1px solid var(--line-inv); position: relative; }
 .oc-link .num { font-family: var(--f-mono); font-size: 12px; color: var(--blue-300); letter-spacing: .1em; }
-.oc-link .mask { overflow: hidden; display: block; }
+.oc-link .mask { overflow: hidden; display: block; min-width: 0; container-type: inline-size; }
 .oc-link .t { display: block; }
-.oc-link .roll { display: block; height: 1em; overflow: hidden; font-family: var(--f-display); font-weight: 800; text-transform: uppercase; letter-spacing: -.045em; font-size: clamp(48px, 7.4vw, 116px); line-height: 1; }
+.oc-link .roll { display: block; height: 1em; overflow: hidden; font-family: var(--f-display); font-weight: 800; text-transform: uppercase; letter-spacing: -.045em; font-size: min(clamp(48px, 7.4vw, 116px), 100cqi / 6); line-height: 1; }
 .oc-link .roll-in { display: flex; flex-direction: column; transition: transform .7s var(--ease); }
 .oc-link .roll-in > span { display: block; height: 1em; line-height: 1; white-space: nowrap; }
 .oc-link:hover .roll-in { transform: translateY(-1em); }
@@ -639,7 +639,7 @@ button { font: inherit; cursor: pointer; color: inherit; -webkit-tap-highlight-c
   .oc-bg span:nth-child(4) { display: none; }
   .oc-main { padding-top: 4px; gap: 28px; }
   .oc-link { grid-template-columns: 40px 1fr auto; padding: 10px 0; }
-  .oc-link .roll { font-size: clamp(34px, 10vw, 60px); }
+  .oc-link .roll { font-size: min(clamp(34px, 10vw, 60px), 100cqi / 6); }
   .oc-link .go { width: 46px; height: 46px; }
   .oc-quick { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
   .oc-quick a { display: flex; align-items: center; justify-content: center; gap: 10px; height: 58px; border-radius: 16px; background: rgba(255,255,255,.06); border: 1px solid var(--line-inv); font-family: var(--f-display); font-weight: 700; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; transition: transform .2s; }
